@@ -76,6 +76,17 @@ const jsonLd = {
       hasCredential: [
         {
           '@type': 'EducationalOccupationalCredential',
+          name: 'Participant - Web Dev Senior Track (Ages 15–17)',
+          credentialCategory: 'Certificate of Participation',
+          recognizedBy: {
+            '@type': 'Organization',
+            name: 'Kenzie Xavier Productions - 2026 International Digital Coding Competition',
+          },
+          dateCreated: '2026-11-15',
+          url: `${siteUrl}/idcc-2026-certificate.pdf`,
+        },
+        {
+          '@type': 'EducationalOccupationalCredential',
           name: 'Participant - Web Development Competition (High School Category)',
           credentialCategory: 'Certificate of Participation',
           identifier: '1252/PL3.13/SRt/ITECHNO CUP/HIMATIK PNJ/IX/2026',

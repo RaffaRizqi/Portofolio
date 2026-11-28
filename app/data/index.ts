@@ -51,6 +51,17 @@ export const PROJECTS = [
     isReleasePaused: false
   },
   {
+    title: '2026 International Digital Coding Competition',
+    description: 'Certificate of Participation atas pencapaian berkompetisi dan submit proyek pada kategori Web Dev - Senior Track (Ages 15–17) di ajang 2026 International Digital Coding Competition oleh Kenzie Xavier Productions.',
+    techStack: ['Web Development', 'Senior Track', 'International Competition', 'Responsive Web', 'Kenzie Xavier Productions'],
+    category: ['Web', 'UI/UX', 'Kompetisi'],
+    image: '/idcc-2026-certificate.png',
+    link: '/idcc-2026-certificate.pdf',
+    badgeText: 'Kompetisi Internasional',
+    customActionText: 'Lihat Sertifikat Resmi (PDF)',
+    isCertificate: true
+  },
+  {
     title: 'ITechno Cup 2026 — Web Development Competition',
     description: 'Partisipasi kompetisi Web Development tingkat nasional (kategori Siswa SMA/SMK) yang diselenggarakan oleh HIMATIK Politeknik Negeri Jakarta (PNJ). Mewakili tim DragonTech.',
     techStack: ['Web Development', 'DragonTech', 'HIMATIK PNJ', 'Responsive Web', 'UI/UX Design'],
