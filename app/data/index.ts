@@ -18,6 +18,14 @@ export const SKILLS = [
 
 export const PROJECTS = [
   {
+    title: 'RebaFlix Web — Platform Streaming Film & Series',
+    description: 'Platform streaming film dan serial TV berbasis web dengan dark UI sinematik, multi-server video player, kategori layanan populer, pencarian, dan autentikasi user. Dibangun dengan Laravel, PHP, JavaScript, React, Tailwind CSS, dan MySQL.',
+    techStack: ['Laravel', 'PHP', 'JavaScript', 'React', 'Tailwind CSS', 'MySQL', 'REST API'],
+    category: ['Web', 'Backend', 'UI/UX'],
+    image: '/rebaflix-web-preview.jpg',
+    link: 'https://www.rebaflix.biz.id'
+  },
+  {
     title: 'DicodingAja — Full-Stack Agency & Custom CMS',
     description: 'Website digital agency yang sudah live dengan frontend React.js, Vite, dan Tailwind CSS, serta backend Laravel 11 REST API, MySQL, autentikasi Laravel Sanctum, dan CMS internal.',
     techStack: ['React.js', 'Vite', 'Tailwind CSS', 'Laravel 11', 'MySQL', 'Sanctum Auth', 'REST API'],

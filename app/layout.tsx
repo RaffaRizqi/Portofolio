@@ -129,6 +129,15 @@ const jsonLd = {
         {
           '@type': 'SoftwareApplication',
           position: 1,
+          name: 'RebaFlix Web — Streaming Platform',
+          applicationCategory: 'EntertainmentApplication',
+          operatingSystem: 'Web',
+          url: 'https://www.rebaflix.biz.id',
+          description: 'Full-stack movie and TV series streaming web platform built with Laravel, PHP, JavaScript, React, Tailwind CSS, and MySQL.',
+        },
+        {
+          '@type': 'SoftwareApplication',
+          position: 2,
           name: 'DicodingAja — Full-Stack Agency & Custom CMS',
           applicationCategory: 'BusinessApplication',
           operatingSystem: 'Web',

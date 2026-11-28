@@ -29,7 +29,7 @@ export function HeroSection() {
   const heroPills = ['Next.js 14', 'React', 'Laravel', 'Vue.js', 'TypeScript', 'MySQL', 'Supabase', 'Mandarin HSK 5'];
   const showcaseProjects = [
     { name: 'RebaSIM', image: '/rebasim-preview.png', label: 'OTP Wallet' },
-    { name: 'RebaMedia', image: '/raffzsmm-preview.png', label: 'SMM Panel' }
+    { name: 'RebaFlix Web', image: '/rebaflix-web-preview.jpg', label: 'Streaming Web' }
   ];
 
   // Infinite looping typewriter effect for the role title
