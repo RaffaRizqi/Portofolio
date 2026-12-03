@@ -51,6 +51,17 @@ export const PROJECTS = [
     isReleasePaused: false
   },
   {
+    title: 'IDwebTalks — Agent Mode: Hermes AI',
+    description: 'Certificate of Appreciation atas partisipasi aktif dalam webinar "Agent Mode: Optimalkan Workflow dan Produktivitas dengan Hermes AI" yang diselenggarakan oleh IDwebTalks powered by IDwebhost (No: 004/IDWEBTALKS-I/XI/2026).',
+    techStack: ['AI Agent', 'Hermes AI', 'Workflow Automation', 'IDwebTalks', 'IDwebhost'],
+    category: ['Web', 'Kompetisi'],
+    image: '/idwebtalks-hermes-ai-certificate.png',
+    link: '/idwebtalks-hermes-ai-certificate.pdf',
+    badgeText: 'Sertifikat Webinar',
+    customActionText: 'Lihat Sertifikat Resmi (PDF)',
+    isCertificate: true
+  },
+  {
     title: '2026 International Digital Coding Competition',
     description: 'Certificate of Participation atas pencapaian berkompetisi dan submit proyek pada kategori Web Dev - Senior Track (Ages 15–17) di ajang 2026 International Digital Coding Competition oleh Kenzie Xavier Productions.',
     techStack: ['Web Development', 'Senior Track', 'International Competition', 'Responsive Web', 'Kenzie Xavier Productions'],

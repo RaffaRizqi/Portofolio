@@ -76,6 +76,18 @@ const jsonLd = {
       hasCredential: [
         {
           '@type': 'EducationalOccupationalCredential',
+          name: 'Webinar Participant - Agent Mode: Optimalkan Workflow dan Produktivitas dengan Hermes AI',
+          credentialCategory: 'Certificate of Appreciation',
+          identifier: '004/IDWEBTALKS-I/XI/2026',
+          recognizedBy: {
+            '@type': 'Organization',
+            name: 'IDwebTalks powered by IDwebhost',
+          },
+          dateCreated: '2026-11-27',
+          url: `${siteUrl}/idwebtalks-hermes-ai-certificate.pdf`,
+        },
+        {
+          '@type': 'EducationalOccupationalCredential',
           name: 'Participant - Web Dev Senior Track (Ages 15–17)',
           credentialCategory: 'Certificate of Participation',
           recognizedBy: {
